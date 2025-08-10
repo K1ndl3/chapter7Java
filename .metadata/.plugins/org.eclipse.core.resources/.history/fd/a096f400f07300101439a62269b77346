@@ -1,0 +1,25 @@
+package p2;
+
+public class ArrayClass {
+	private int values[];
+	
+	
+	public ArrayClass(int[] initialValues) { values = initialValues; }
+	public void swapFirstAndLast() {
+		int temp = values[0];
+		values[0]  = values[9];
+		values[9] = temp;		
+	}
+	public void rightShift() {
+		int size = values.length;
+		values[size - 1] = values[0];
+		for (int i = size - 1; i > 0; i--) {
+			values[i] = values[i-1];
+		}
+	}
+	public void printArray() {
+		for (int i = 0; i < values.length; i++) {
+			System.out.print(values[i] + " ");
+		}
+	}
+}
